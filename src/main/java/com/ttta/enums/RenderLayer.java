@@ -4,5 +4,7 @@ public enum RenderLayer {
     Menu,
     AuthMenu,
     Game,
-    Leaderboard
+    Leaderboard,
+    Management,
+    Exit
 }

@@ -1,2 +1,12 @@
-.vscode
-target
+target/
+*.class
+*.jar
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+*.env
+db.env
